@@ -1,0 +1,75 @@
+country_code,category,qtd_produtos
+US,Soccer,134
+MX,Lifestyle,118
+BR,Football,118
+BR,Lifestyle,105
+US,Lifestyle,93
+MX,Football,91
+IN,Football,67
+KR,Lifestyle,36
+IN,Lifestyle,36
+FR,Running,33
+IN,Gym & Training,33
+DE,Lifestyle,31
+IN,Running,30
+DE,Running,30
+US,Running,28
+FR,Lifestyle,26
+MX,Running,24
+US,Golf,23
+GB,Running,23
+GB,Lifestyle,22
+US,Workout,22
+KR,Running,21
+MX,Training,21
+FR,Football,20
+DE,Football,20
+BR,Training,17
+FR,Hiking,15
+GB,Football,13
+GB,Gym & Training,12
+DE,Fitness & Training,11
+US,Skateboarding,10
+FR,Fitness & Training,10
+US,Motorsport,10
+FR,Esportes de Inverno,9
+DE,Trail Running,9
+IN,Walking,9
+MX,Basketball,8
+GB,Trail Running,8
+BR,Running,7
+MX,Skateboarding,7
+IN,Motorsport,7
+US,Basketball,6
+MX,Trail Running,5
+FR,Trail Running,4
+IN,Basketball,4
+GB,Hiking,4
+GB,Motorsport,3
+MX,Golf,3
+MX,Walking,2
+US,Hiking,2
+FR,Motorsport,2
+IN,Cricket,2
+DE,Hiking,2
+MX,Tennis,2
+IN,Tennis,2
+BR,Skateboarding,2
+KR,Basketball,2
+DE,Motorsport,2
+US,HIIT,1
+BR,Tennis,1
+FR,Basketball,1
+DE,Shoes,1
+GB,Golf,1
+DE,Basketball,1
+BR,Basketball,1
+KR,Training,1
+DE,Golf,1
+FR,Golf,1
+GB,Basketball,1
+GB,Shoes,1
+US,Tennis,1
+US,Baseball,1
+US,Yoga,1
+MX,Originals,1
